@@ -22,6 +22,6 @@ fecha conta = end
 string ale = string
 desce uma = return
 ta gelada? = if
-ta nao patrao = else \n
+ta nao patrao = else
 tem certeza? = elseif
 quebrou o copo = break
