@@ -1,6 +1,6 @@
-TACÁ-LO PAU = begin
+taca-le pau = begin
 
-TÔ CAGANO DE MEDO = try
+to cagano de medo = try
 
 lei seca = catch 
 
