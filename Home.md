@@ -10,7 +10,11 @@ pilsen = int
 
 ipa = float 
 
+bock = boolean
+
 ale = string
+
+bar vazio = void
 
 porção<T> = array<T>
 
@@ -35,3 +39,7 @@ conta pra gente = print
 qual a boa = read
 
 quebrou o copo = break
+
+chega ai queridao = import
+
+traz pra nois aquela T = function T
