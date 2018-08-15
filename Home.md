@@ -12,6 +12,10 @@ ipa = float
 
 bock = boolean
 
+gelada = true
+
+quente = false
+
 ale = string
 
 bar vazio = void
@@ -43,3 +47,23 @@ quebrou o copo = break
 chega ai queridao = import
 
 traz pra nois aquela T = function T
+
+casco vazio = null
+
+nova no mercado = new
+
+traz mais uma = continue
+
+tu memo = this
+
+brahma = default
+
+deu pt = throw
+
+de = in
+
+cerva = class
+
+trincando = const
+
+da galera = static
